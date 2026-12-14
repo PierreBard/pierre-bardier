@@ -8,7 +8,9 @@ summary: |
     A new efficiency-preserving transfer principle, a family of preference-based social orderings to evaluate the allocation of ressources in a given economy. 
     <br><br>
 
-    Received a **Best Young Scholar Paper Award at the SCW26 Meeting (University of Tokyo).**
+    Received a **Best Young Scholar Paper Award at the SCW26 Meeting (University of Tokyo).**<br><br>
+
+    New version coming soon.
 #cover:
     #image: "picture degree.png"
     #alt: "Image caption"
@@ -19,7 +21,8 @@ summary: |
 
 ##### Download
 
-[**<mark class="blue">Paper</mark>**](Efficiency_conditional_priority_to_the_worst_off.pdf)
+[**<mark class="blue">Paper</mark>**](Efficiency_conditional_priority_to_the_worst_off.pdf)<br><br>
+**A new version is coming soon.**
 
 ---
 
